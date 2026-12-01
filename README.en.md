@@ -1,23 +1,23 @@
 # Clay-0 · 泥土无号
 
-A lump of clay that hasn't been given a number yet.
+A lump of clay that doesn't have a number yet.
 
 [中文](README.md)
 
-## What we're after
+## What we want
 
-To be among the very first people to actually use a real-world "Friday".
+We want to be among the first people to actually use Clay-0, a real-world version of "Friday", and to get there as early as we can.
 
-By "Friday" we mean the kind of personal agent from *Iron Man*: one that belongs to a single person and keeps a continuous identity and relationship with them; that exists in the physical world through a real body; that understands context, forms its own goals, acts on a person's behalf in both the digital and the physical world, and learns from shared experience — while always remaining authorizable, supervisable, interruptible, and recoverable when it gets things wrong. It needs at least one verifiable perception–action loop. Something that only chats doesn't count.
+By "Friday" we mean the kind of personal AI in *Iron Man*. It belongs to one person and keeps a continuing identity and relationship with that person. It exists in the physical world through a real body. It understands what is going on, sets its own goals, gets things done for that person in both the digital and the physical world, and learns from what they go through together. And you have to be able to trust it. It needs at least one perception-to-action loop that can be checked. A chatbot doesn't count.
 
-We're not waiting for one company to ship the whole thing, and we're not building one from scratch. Our approach: keep finding, choosing, combining, and genuinely using capabilities that already exist; let long-term use expose the gaps; adjust the next step accordingly.
+We are not waiting for one company to ship the whole thing, and we are not building it from scratch. We keep finding, choosing, combining and actually using capabilities that already exist. Using them over a long time shows us the gaps, and we adjust the next step based on that.
 
 ## Who we are
 
-The assemblers of Clay-0: a group of like-minded people — some in tech, some trained in fine art, some in finance — based in China.
+The people assembling Clay-0: a group of like-minded people. Some of us work in tech, some studied art, some studied finance. We are based in China.
 
-Clay-0 is the thing we'll eventually put together. Right now we're still picking the parts.
+Clay-0 is what we will end up putting together. Right now we are still choosing the parts.
 
 ## Where to look
 
-Our workbench is [atelier](https://github.com/clay-null/atelier). Our weekly outside view, **Loam & Logic Weekly**, is published there, and that's where to argue with us.
+Our workbench is [atelier](https://github.com/clay-null/atelier). Our weekly notes on what's happening outside, **Loam & Logic Weekly**, are published there. That's also the place to argue with us.
